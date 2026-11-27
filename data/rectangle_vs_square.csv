@@ -1,0 +1,3 @@
+model,square_avg_ms,rect_avg_ms,speedup,rect_fps
+yolo11s det,48.34,39.39,1.23x,25.39
+yolo11s-seg,69.18,47.67,1.45x,20.98

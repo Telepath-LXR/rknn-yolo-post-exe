@@ -1,0 +1,10 @@
+model,params_M,gflops_640x640,gflops_640x384,rect_ratio
+yolov8n,3.16,8.86,,
+yolov8s,11.17,28.81,,
+yolo11n,2.62,6.67,,
+yolo11s,9.46,21.84,13.07,0.60
+yolov8n-seg,3.41,12.14,7.28,0.60
+yolov8s-seg,11.82,40.34,24.20,0.60
+yolo11n-seg,2.88,9.96,5.96,0.60
+yolo11s-seg,10.11,33.36,19.99,0.60
+yolo11l-seg,26.0,,279.25,

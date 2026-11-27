@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.rknn
+*.onnx
+*.zip
+results/
+dumps/
+*.pgm
+*.jpg
+*.mp4
